@@ -1,1 +1,1 @@
-The build has not yet started. `docs/intent.md` has been clarified through an interview and is ready to plan from.
+The build has not yet started. `docs/intent.md` has been clarified through an interview, and `docs/spec.md` has the requirements and design for the MVP. The decisions at the top of the spec are agreed. Next: choose a mockup of the dashboard and pipeline, then write the build plan.
