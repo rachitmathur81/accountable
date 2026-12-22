@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/instrument-sans';
+@import '@fontsource/instrument-serif';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* The brand, from docs/BRAND.md. The -tint and -text shades are worked out in docs/spec.md. */
+@theme {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-transparent: transparent;
+  --color-page: #f0f4f5;
+  --color-ink: #073b4c;
+  --color-muted: #4a6b78;
+  --color-line: #cdd8db;
+  --color-green: #06d6a0;
+  --color-green-tint: #daf9f1;
+  --color-green-text: #046b51;
+  --color-marigold: #ffc145;
+  --color-marigold-tint: #fff6e3;
+  --color-marigold-text: #7a5000;
+  --color-coral: #f78c6b;
+  --color-coral-tint: #feeee9;
+  --color-coral-text: #a23f22;
+  --color-cerulean: #118ab2;
+  --color-cerulean-tint: #dbedf3;
+  --color-cerulean-text: #0b6582;
+  --color-raspberry: #ef476f;
+  --color-raspberry-tint: #fde3e9;
+  --color-raspberry-text: #b81c43;
+  --color-won-tint: #dce4e7;
+  --color-lost-tint: #e9eef0;
+
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-mono: 'JetBrains Mono Variable', ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    @apply min-w-[1000px] bg-page font-sans text-[15px] leading-normal text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-semibold tracking-[-0.01em];
+  }
+  button:not(:disabled),
+  [role='button'] {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-cerulean);
+    outline-offset: 2px;
+  }
+}
+
+/* Money, dates and counts, so that columns of figures line up. */
+@utility num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+}

@@ -212,7 +212,7 @@ Three choices keep it ready for sign-in, Supabase and ERP:
 | Drag and drop | `@hello-pangea/dnd`: made for boards like this one, with keyboard support |
 | Forms | React Hook Form |
 | Styling | Tailwind CSS, with the brand's colors and fonts as its theme |
-| Dialogs, menus and selects | Radix UI |
+| Dialogs | Radix UI. Drop-down lists are the browser's own |
 | Icons and brief messages | Lucide and Sonner |
 | Fonts | Fontsource packages, bundled with the app |
 | Starting both servers | `concurrently` |

@@ -1,0 +1,26 @@
+[project]
+name = "accountable"
+version = "0.1.0"
+description = "Accountable, a sales CRM"
+requires-python = ">=3.12,<3.13"
+dependencies = ["fastapi>=0.121", "sqlalchemy>=2.0", "uvicorn>=0.38"]
+
+[dependency-groups]
+dev = ["httpx2", "pytest>=9", "ruff>=0.14"]
+
+[build-system]
+requires = ["uv_build>=0.9"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = "backend"
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
