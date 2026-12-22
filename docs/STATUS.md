@@ -1,1 +1,1 @@
-The build has not yet started. `docs/intent.md` has been clarified through an interview, and `docs/spec.md` has the requirements and design for the MVP. Its look follows the chosen mockup, `docs/mockups/c-flow.html`. Next: write the build plan.
+The build has not yet started. `docs/intent.md` has been clarified through an interview, `docs/spec.md` has the requirements and design for the MVP, and `docs/plan.md` has the build plan in six phases. The look follows the chosen mockup, `docs/mockups/c-flow.html`. Next: review the plan, then build it.
