@@ -141,12 +141,12 @@ Each phase ends with its tests passing, `npm run check` clean and `docs/STATUS.m
 | File | Proves |
 |---|---|
 | `test_stages.py` | S1 to S7: every kind of move (open to open, to Won, to Lost, between Won and Lost, reopened, added as Won then reopened), and values typed by hand |
-| `test_moves.py` | Drop at the top, middle, end and in an empty column, and within a column both ways. Positions stay 0, 1, 2 with no gaps. One history entry per change of stage and none within a column |
-| `test_records.py` | Add, read, edit and delete. Required fields only, and each kind of invalid input gets a clear 422 for the right field. Unknown ids get 404 |
+| `test_moves.py` | Drop at the top, middle, end and in an empty column, and within a column both ways. Positions stay 0, 1, 2 with no gaps. One history entry per change of stage and none within a column. New deals, and deals whose stage changes in the form, go to the top of the column (P6) |
+| `test_records.py` | Add, read, edit and delete. Required fields only, and each kind of invalid input gets a clear 422 for the right field. Unknown ids get 404. Two records can share a name (E5), and a website gets `https://` added when it's missing (E3) |
 | `test_deleting.py` | Each row of the spec's table on deleting, and that the counts are right |
 | `test_activities.py` | A1 to A5: exactly one contact or deal, no future times, marking done and not done, the order of timelines, and a contact's timeline when a deal's main contact changes |
-| `test_dashboard.py` | Every figure in D1 against a small set worked out by hand, with lost and reopened deals, the edges of months, and a month with nothing won. D2's groups at yesterday, today and tomorrow |
-| `test_seed.py` | The sample data covers what the spec asks for, is the same twice on one day, loads once only, and stays away after everything is deleted |
+| `test_dashboard.py` | Every figure in D1 against a small set worked out by hand, with lost and reopened deals, the edges of months, and a month with nothing won. D2's groups at yesterday, today and tomorrow. Recent activity is the 10 latest of both kinds (D3), and the charts cover 12 months across a year end (D4) |
+| `test_seed.py` | The sample data covers what the spec asks for, is the same twice on one day, loads once only, and stays away after everything is deleted. The reset works while the app has the database open (G4) |
 
 ### Frontend, with Vitest
 
@@ -162,11 +162,11 @@ The frontend is built once. Each worker then gets its own servers, ports and tem
 | File | Success criterion | Journey |
 |---|---|---|
 | `start.spec.ts` | 1 | Land on the dashboard and find sample data in every section. One test uses `npm run dev` itself |
-| `records.spec.ts` | 2 | For each table: add, search, sort, edit, cancel a delete, delete. Check after a refresh and a restart. Reset brings back the sample data |
-| `linked.spec.ts` | 3 | Filter contacts by each status. Go from an organization to a contact to a deal and back |
+| `records.spec.ts` | 2 | For each table: add, search, sort, edit, cancel a delete, delete. Check after a refresh and a restart. Reset brings back the sample data. Open a record from a searched, sorted and filtered table, go back, and find the same view (T4) |
+| `linked.spec.ts` | 3 | Filter contacts by each status. Go from an organization to a contact to a deal and back. Edit and delete from a record's page (R4) |
 | `pipeline.spec.ts` | 4 | Drag to another column, within a column and by keyboard, then refresh. Check totals, probability and the deals table. Lose a deal with a reason and with Skip, reopen it, add one in a column, see a late one. A failed save puts the card back |
 | `activities.spec.ts` | 5 | Log, edit, mark done and delete on a contact and a deal. A change of stage appears in the timeline |
-| `dashboard.spec.ts` | 6 | Win a deal and see each figure change by the right amount. Add a follow-up, mark it done, undo. The open pipeline matches the board |
+| `dashboard.spec.ts` | 6 | Win a deal and see each figure change by the right amount. Add a follow-up, mark it done, undo. Open a deal from a follow-up and from recent activity. The open pipeline matches the board |
 
 ### By hand
 
