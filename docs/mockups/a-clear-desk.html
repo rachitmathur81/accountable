@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Mockup A: Clear desk</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif&family=JetBrains+Mono:wght@400..700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0}[hidden]{display:none!important}body{background:#F0F4F5;color:#073B4C;font:400 15px/1.45 "Instrument Sans",system-ui,sans-serif}.num{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums;letter-spacing:-.02em}h1,h2,h3{font-weight:600;letter-spacing:-.01em}ul{list-style:none;padding:0}a{color:inherit;text-decoration:none}button{font:600 15px "Instrument Sans",sans-serif;border:0;cursor:pointer;color:#073B4C;display:inline-flex;align-items:center;gap:7px}:focus-visible{outline:3px solid #118AB2;outline-offset:2px}small,.muted{color:#4A6B78}svg{display:block}.axis{font-size:12px}.axis:not(.num){font-family:"Instrument Sans",sans-serif}.mark{font-size:13px;font-weight:600}.nav-item[aria-disabled]{cursor:default}.late{display:inline-flex;align-items:center;gap:4px;background:#FDE3E9;color:#B81C43;font-size:12.5px;font-weight:600;border-radius:6px;padding:2px 7px}.task,.feed li{display:flex;align-items:flex-start;gap:12px}.task{cursor:pointer}.task span,.feed span{flex:1;min-width:0}.list b{font-weight:500;display:block}.list small{font-size:13.5px}.list time{white-space:nowrap;font-size:13px;color:#4A6B78;padding-top:2px}.task input{width:19px;height:19px;margin-top:2px;accent-color:#046B51;flex:none}.task:has(:checked) b{text-decoration:line-through;color:#4A6B78}.over{color:#B81C43!important;font-weight:600}.kind{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;flex:none;background:#DBEDF3;color:#0B6582}.kind.stage{background:#DAF9F1;color:#046B51}.kind.note{background:#FFF6E3;color:#7A5000}.kind.email{background:#FEEEE9;color:#A23F22}.card{cursor:grab;background:#fff}.card.dragging{opacity:.45}.cards{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#CDD8DB transparent}.card h3{font-size:14.5px;line-height:1.3}.card p{font-size:13.5px;color:#4A6B78}
+/* A: white sidebar and white panels, laid out as the spec describes */
+.app{display:grid;grid-template-columns:224px minmax(0,1fr);min-height:100vh}
+.side{background:#fff;padding:26px 14px}.name{position:sticky;top:26px}#nav{position:sticky;top:82px}
+.name{font-size:21px;font-weight:700;letter-spacing:-.03em;padding:0 12px 26px;display:block}
+.nav-item{display:flex;align-items:center;gap:11px;padding:10px 12px;border-radius:10px;font-weight:500;color:#466572;margin-bottom:3px}
+.nav-item[aria-current]{background:#DAF9F1;color:#073B4C;font-weight:600}
+main{padding:28px 32px 40px;min-width:0}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+h1{font-size:28px;line-height:1.2}header em{font:400 19px "Instrument Serif",serif;color:#4A6B78}
+.go{background:#06D6A0;padding:11px 17px;border-radius:10px}
+.panel{background:#fff;border-radius:16px;padding:20px 22px;min-width:0}
+.panel h2{font-size:16.5px;margin-bottom:14px}
+.grid{display:grid;gap:18px;margin-bottom:18px}.g4{grid-template-columns:repeat(4,1fr)}.g21{grid-template-columns:2fr 1fr}.g2{grid-template-columns:1fr 1fr}
+.fig .num{font-size:29px;font-weight:600;line-height:1.25;display:block;margin:5px 0 3px}.fig p{font-weight:500}.fig small{font-size:13.5px}
+.up{color:#046B51;font-weight:600}
+.fun{display:grid;grid-template-columns:96px 1fr 128px;align-items:center;gap:12px;height:54px}
+.fun i{display:block;height:34px;border-radius:5px;margin:auto}.fun>span{text-align:right}.fun small{display:block;font-size:12.5px;line-height:1.2}
+.fun b{font-weight:500}
+.pipe{margin-bottom:13px}.pipe div{display:flex;justify-content:space-between;margin-bottom:6px;font-size:14.5px}
+.pipe u{display:block;height:9px;border-radius:0 4px 4px 0;margin-bottom:3px}
+.key{display:flex;gap:18px;font-size:13px;color:#4A6B78;margin:-8px 0 12px}.key span:before{content:"";display:inline-block;width:14px;height:9px;border-radius:2px;background:#4A6B78;margin-right:6px}.key span:last-child:before{background:#C3D0D5}
+.group{font-size:13.5px;color:#4A6B78;margin:14px 0 4px}.group.g0{color:#B81C43;margin-top:0}
+.list li{padding:8px 0}
+/* board */
+body[data-page=pipeline]{overflow:hidden}[data-view=pipeline]{height:calc(100vh - 56px);display:flex;flex-direction:column}
+.totals{display:flex;gap:44px;margin-bottom:18px}.totals .num{font-size:25px;font-weight:600;display:block}
+.board{display:grid;grid-template-columns:repeat(6,minmax(176px,1fr));gap:14px;flex:1;min-height:0;overflow-x:auto}
+.col{display:flex;flex-direction:column;min-height:0}
+.top{padding:0 4px 12px}.top h2{font-size:15.5px;display:flex;align-items:center;gap:8px}.top h2:before{content:"";width:11px;height:11px;border-radius:4px;background:var(--c)}.top h2 span{color:#4A6B78;font-weight:500}
+.top button{margin-left:auto;background:#fff;padding:5px;border-radius:8px}
+.top p{font-size:14px;margin-top:6px}.top p small{display:block;font-size:13px}
+.cards{flex:1;padding-bottom:20px}.card{border-radius:12px;padding:13px 14px;margin-bottom:10px}
+.card .row{display:flex;justify-content:space-between;align-items:center;margin-top:9px;font-size:13.5px}.card .val{font-weight:600;font-size:15px}
+.pc{background:var(--t);color:var(--x);border-radius:6px;padding:1px 6px;font-weight:600;font-size:12.5px}
+</style></head><body><div class="app"><nav class="side" aria-label="Sections"><span class="name">Accountable</span><div id="nav"></div></nav>
+<main><div data-view="dashboard"><header><div><h1>Dashboard</h1><em>Tuesday 22 December 2026. All amounts in US dollars.</em></div><button class="go" id="add">Add deal</button></header>
+<div class="grid g4" id="figs"></div>
+<div class="grid g21"><section class="panel"><h2>Revenue won by month</h2><div id="line"></div></section><section class="panel"><h2>Deals won by month</h2><div id="bar"></div></section></div>
+<div class="grid g2"><section class="panel"><h2>Sales funnel</h2><div id="funnel"></div></section><section class="panel"><h2>Open pipeline by stage</h2><div class="key"><span>Value</span><span>Expected revenue, in the paler shade</span></div><div id="pipe"></div></section></div>
+<div class="grid g2"><section class="panel"><h2>Follow-ups</h2><div id="tasks"></div></section><section class="panel"><h2>Recent activity</h2><div id="feed"></div></section></div></div>
+<div data-view="pipeline" hidden><header><h1>Pipeline</h1><button class="go">Add deal</button></header><div class="totals" id="totals"></div><div class="board" id="board"></div></div></main></div>
+<script src="shared.js"></script><script>
+document.getElementById('nav').innerHTML = nav();
+const $ = id => document.getElementById(id);
+$('add').innerHTML = icon('plus') + 'Add deal'; document.querySelectorAll('.go')[1].innerHTML = icon('plus') + 'Add deal';
+$('tasks').innerHTML = followups(); $('feed').innerHTML = activity();
+function dash() {
+  const f = figures(), up = Math.round((f.now.revenue / f.last.revenue - 1) * 100), top = f.reached[0].value, big = Math.max(...f.byStage.map(s => s.value));
+  $('figs').innerHTML = [['Revenue won this month', money(f.now.revenue), `<span class="up">${up >= 0 ? 'Up' : 'Down'} ${Math.abs(up)}%</span> on November`], ['Deals won this month', f.now.count, `${f.last.count} in November`], ['Open pipeline', money(f.openValue), `${f.open.length} open deals, ${f.late} late`], ['Expected revenue', money(f.expected), 'From open deals']].map(x => `<section class="panel fig"><p>${x[0]}</p><span class="num">${x[1]}</span><small>${x[2]}</small></section>`).join('');
+  lineChart($('line'), { height: 268, line: '#04795B', area: '#E6FBF6', grid: '#E6ECEE', muted: '#4A6B78', ink: '#073B4C', surface: '#fff' });
+  barChart($('bar'), { height: 268, fill: '#06D6A0', grid: '#E6ECEE', muted: '#4A6B78' });
+  $('funnel').innerHTML = f.reached.map(s => `<div class="fun" data-tip="${money(s.value)}|${s.count} deals reached ${s.name}"><b>${s.name}</b><i style="width:${s.value / top * 100}%;background:${s.color}"></i><span class="num">${money(s.value)}<small>${s.count} deals</small></span></div>`).join('');
+  $('pipe').innerHTML = f.byStage.map(s => `<div class="pipe" data-tip="${money(s.expected)} expected|of ${money(s.value)} at ${s.name}"><div><b style="font-weight:500">${s.name}</b><span class="num">${money(s.value)}</span></div><u style="width:${s.value / big * 100}%;background:${s.color}"></u><u style="width:${s.expected / big * 100}%;background:${s.color}73"></u></div>`).join('');
+}
+board($('board'), {
+  head: (s, t) => `<div class="top"><h2>${s.name} <span class="num">${t.count}</span><button aria-label="Add deal at ${s.name}">${icon('plus', 15)}</button></h2><p class="num">${money(t.value)}<small>${money(t.expected)} expected</small></p></div>`,
+  card: d => `<h3>${d.name}</h3><p>${d.org}</p><div class="row"><span class="num val">${money(d.value)}</span><span class="num pc">${d.prob}%</span></div><div class="row"><span class="num muted">${day(d.close)}</span>${isLate(d) ? late() : ''}</div>`,
+  onChange: f => $('totals').innerHTML = `<p>Open pipeline<span class="num">${money(f.openValue)}</span></p><p>Expected revenue<span class="num">${money(f.expected)}</span></p><p>Open deals<span class="num">${f.open.length}</span></p>` });
+start(id => id === 'dashboard' && dash());
+</script></body></html>

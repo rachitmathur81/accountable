@@ -140,20 +140,21 @@ Light mode, designed for screens 1280 px wide and up, and usable at 1024 px.
 
 Won is Midnight with white text. Lost is `#CDD8DB` with Midnight text. The text colors in the last column all have a contrast of at least 4.5. Color is never the only signal: badges carry words, and chart figures are labelled.
 
-**Type.** Instrument Sans for headings and text. JetBrains Mono for money, percentages, dates in tables and counts, so columns line up. Instrument Serif appears only as an accent, in the line under the dashboard's title.
+**Type.** Instrument Sans for headings and text. JetBrains Mono for money, percentages, dates in tables and counts, so columns line up. Instrument Serif appears only as an accent, in the dashboard's headline and page titles.
 
 **Words.** Plain and short: "Add deal", "Delete contact", "No deals match your search". Money always carries its currency: `$48,000`, with cents only when there are any, and `$48K` on chart axes. The dashboard and board also say "All amounts in US dollars". Dates read `14 Mar 2027`.
 
 ### Layout
 
-A fixed white sidebar on the left holds the Accountable name and the five sections, with the current one on a Sea Green tint. Each page has a title and its main action at the top right.
+The look follows mockup C, Flow, chosen on 22 December 2026 from three in `docs/mockups/`: `c-flow.html`, with screenshots in `c-flow-dashboard.png` and `c-flow-pipeline.png`. The other screens follow its style. Where the mockup and this spec differ, the spec wins. The mockup's code is a sketch, so the app doesn't reuse it.
+
+A bar across the top holds the Accountable name, the five sections in a white rounded strip with the current one in Midnight, and the page's main action on the right.
 
 **Dashboard**, top to bottom:
 
-1. Four figures: revenue won this month (compared with last month), deals won this month, open pipeline, and expected revenue.
-2. Revenue won by month, a line chart, two thirds wide. Deals won by month, a bar chart, one third.
-3. The sales funnel, from New to Won, showing value and number of deals at each stage. Beside it, the open pipeline by stage, with bars for value and expected revenue.
-4. Follow-ups and recent activity, side by side.
+1. A headline with the revenue won this month, such as "$95,500 won so far this month", and how it compares with last month. To its right: deals won this month, open pipeline and expected revenue.
+2. The sales funnel, full width, as one band that narrows from New to Won. Above each stage: its name, the value that reached it and the number of deals. Below each open stage: its open deals now, with their value and expected revenue. Below Won: the deals won this month and their value.
+3. Three columns: follow-ups, then the two monthly charts, then recent activity. Revenue won by month is a line chart, and deals won by month a bar chart below it. Both are Midnight, with this month in Sea Green.
 
 Charts show exact figures on hover and have a text summary for screen readers.
 
@@ -161,13 +162,11 @@ Charts show exact figures on hover and have a text summary for screen readers.
 
 **Record pages** have the details in a panel on the left and the timeline, or linked records for an organization, on the right. A form for logging an activity sits at the top of the timeline.
 
-**Pipeline** fits six columns side by side and scrolls sideways when narrow. The board's totals stay at the top, and each column scrolls by itself.
+**Pipeline** has the board's totals at the top right. Under them, a slim bar shows how the open value divides between the four open stages. Each column is a white panel with its stage name on a pale tint, its figures and an add button, and holds pale gray cards. Six columns fit side by side, with Won and Lost a little narrower. The board scrolls sideways when the window is narrow, and each column scrolls by itself.
 
 **Forms** open in a panel from the right, and confirmations in a small dialog. Both can be used with the keyboard: focus moves in, Escape closes, and focus returns afterwards.
 
 **Loading, empty and error states.** Every screen has all three. Empty lists offer the add button, and errors offer Try again. Successful saves show a brief message.
-
-The dashboard and pipeline will follow the mockup chosen from `docs/mockups/`, once there is one.
 
 ### How it fits together
 
@@ -209,7 +208,7 @@ Three choices keep it ready for sign-in, Supabase and ERP:
 | Pages and links | React Router |
 | Loading and saving data | TanStack Query |
 | Tables | TanStack Table |
-| Charts | Recharts, with its funnel chart |
+| Charts | Recharts. The funnel band is a small SVG component of our own, because Recharts' funnel doesn't draw this shape |
 | Drag and drop | `@hello-pangea/dnd`: made for boards like this one, with keyboard support |
 | Forms | React Hook Form |
 | Styling | Tailwind CSS, with the brand's colors and fonts as its theme |

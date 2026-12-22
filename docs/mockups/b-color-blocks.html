@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><title>Mockup B: Color blocks</title><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400..700&family=Instrument+Serif&family=JetBrains+Mono:wght@400..700&display=swap" rel="stylesheet">
+<style>*{box-sizing:border-box;margin:0}[hidden]{display:none!important}body{background:#F0F4F5;color:#073B4C;font:400 15px/1.45 "Instrument Sans",system-ui,sans-serif}.num{font-family:"JetBrains Mono",monospace;font-variant-numeric:tabular-nums;letter-spacing:-.02em}h1,h2,h3{font-weight:600;letter-spacing:-.01em}ul{list-style:none;padding:0}a{color:inherit;text-decoration:none}button{font:600 15px "Instrument Sans",sans-serif;border:0;cursor:pointer;color:#073B4C;display:inline-flex;align-items:center;gap:7px}:focus-visible{outline:3px solid #118AB2;outline-offset:2px}small,.muted{color:#4A6B78}svg{display:block}.axis{font-size:12px}.axis:not(.num){font-family:"Instrument Sans",sans-serif}.mark{font-size:13px;font-weight:600}.nav-item[aria-disabled]{cursor:default}.late{display:inline-flex;align-items:center;gap:4px;background:#FDE3E9;color:#B81C43;font-size:12.5px;font-weight:600;border-radius:6px;padding:2px 7px}.task,.feed li{display:flex;align-items:flex-start;gap:12px}.task{cursor:pointer}.task span,.feed span{flex:1;min-width:0}.list b{font-weight:500;display:block}.list small{font-size:13.5px}.list time{white-space:nowrap;font-size:13px;color:#4A6B78;padding-top:2px}.task input{width:19px;height:19px;margin-top:2px;accent-color:#046B51;flex:none}.task:has(:checked) b{text-decoration:line-through;color:#4A6B78}.over{color:#B81C43!important;font-weight:600}.kind{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;flex:none;background:#DBEDF3;color:#0B6582}.kind.stage{background:#DAF9F1;color:#046B51}.kind.note{background:#FFF6E3;color:#7A5000}.kind.email{background:#FEEEE9;color:#A23F22}.card{cursor:grab;background:#fff}.card.dragging{opacity:.45}.cards{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#CDD8DB transparent}.card h3{font-size:14.5px;line-height:1.3}.card p{font-size:13.5px;color:#4A6B78}
+/* B: Midnight sidebar and chart, solid blocks of brand color */
+.app{display:grid;grid-template-columns:104px minmax(0,1fr);min-height:100vh}
+.side{background:#073B4C;padding:22px 8px;text-align:center}
+#nav{position:sticky;top:94px}
+.name{position:sticky;top:22px;display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:#06D6A0;font-size:26px;font-weight:700;margin:0 auto 26px}
+.nav-item{display:flex;flex-direction:column;align-items:center;gap:5px;padding:11px 2px;border-radius:14px;color:#CDD8DB;font-size:12.5px;font-weight:500;margin-bottom:5px}
+.nav-item[aria-current]{background:#06D6A0;color:#073B4C;font-weight:600}
+main{padding:28px 32px 40px;min-width:0}
+header{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+h1{font-size:36px;letter-spacing:-.035em;line-height:1.1;font-weight:700}header em{font:400 19px "Instrument Serif",serif;color:#4A6B78}
+.go{background:#073B4C;color:#fff;padding:12px 18px;border-radius:14px}
+.block{border-radius:24px;padding:24px 26px;min-width:0;background:#fff}
+.block h2{font-size:18px;margin-bottom:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 296px;gap:14px;margin-bottom:14px}
+.mid{background:#073B4C;color:#fff}.mid h2{margin:0;font-weight:500;font-size:16px;color:#CDD8DB}
+.mid .huge{font-size:60px;font-weight:600;letter-spacing:-.06em;line-height:1.15}.mid p{color:#CDD8DB;margin-bottom:10px}.mid p b{color:#06D6A0;font-weight:600}
+.stack{display:grid;gap:14px}.tile{border-radius:24px;padding:18px 24px;display:flex;flex-direction:column;justify-content:center}
+.tile p{font-weight:600}.tile .num{font-size:35px;font-weight:600;letter-spacing:-.05em;line-height:1.25}.tile span:last-child{font-size:14px}
+.two{display:grid;grid-template-columns:3fr 2fr;gap:14px;margin-bottom:14px}.even{grid-template-columns:1fr 1fr}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;height:290px;align-items:end}
+.step{display:flex;flex-direction:column;justify-content:flex-end;height:100%}
+.step i{border-radius:12px 12px 4px 4px;display:block}.step b{font-size:14.5px;font-weight:600}.step .num{font-size:18px;font-weight:600}.step small{font-size:13px;margin-bottom:8px}
+.open{display:grid;gap:12px}.open li{display:grid;grid-template-columns:1fr auto;gap:2px 12px}.open .bar{grid-column:1/-1;display:flex;height:22px;gap:2px;margin-top:3px}
+.bar i{display:block;border-radius:3px}.bar i:last-child{border-radius:3px 7px 7px 3px}
+.note{font-size:13.5px;color:#4A6B78;margin:-10px 0 14px}
+.group{display:inline-block;font-size:13px;border-radius:8px;padding:3px 10px;margin:14px 0 4px;background:#DBEDF3;color:#0B6582}.group.g0{background:#FDE3E9;color:#B81C43;margin-top:0}.group.g1{background:#FFF6E3;color:#7A5000}
+.list li{padding:8px 0}
+/* board */
+body[data-page=pipeline]{overflow:hidden}[data-view=pipeline]{height:calc(100vh - 48px);display:flex;flex-direction:column}
+.totals{display:flex;gap:12px}.totals p{background:#fff;border-radius:16px;padding:9px 18px;font-size:13.5px;font-weight:500}.totals .num{display:block;font-size:21px;font-weight:600}
+.totals p:first-child{background:#073B4C;color:#fff}
+.board{display:grid;grid-template-columns:repeat(6,minmax(184px,1fr));gap:10px;flex:1;min-height:0;overflow-x:auto}
+.col{display:flex;flex-direction:column;min-height:0;background:var(--t);border-radius:22px;overflow:hidden}
+.top{background:var(--c);color:var(--on);padding:15px 16px 14px;border-radius:22px;position:relative}.top h2{font-size:19px;font-weight:700}
+.top .num{font-size:22px;font-weight:600;letter-spacing:-.05em;display:block}.sub{padding:9px 16px 0;font-size:14px;font-weight:600;color:#073B4C}
+.top button{position:absolute;right:12px;top:12px;background:#fff;border-radius:10px;padding:6px}
+.cards{flex:1;padding:10px 8px}.card{border-radius:14px;padding:13px 14px;margin-bottom:8px}
+.card .val{font-size:19px;font-weight:600;letter-spacing:-.04em;display:block;margin-bottom:3px}
+.row{display:flex;justify-content:space-between;align-items:center;font-size:13px;margin-top:8px}
+.meter{height:6px;border-radius:3px;background:#E9EEF0;margin-top:10px}.meter i{display:block;height:6px;border-radius:3px;background:var(--c)}
+</style></head><body><div class="app"><nav class="side" aria-label="Sections"><span class="name" aria-label="Accountable">A</span><div id="nav"></div></nav>
+<main><div data-view="dashboard"><header><div><h1>Dashboard</h1><em>Tuesday 22 December 2026. All amounts in US dollars.</em></div><button class="go">Add deal</button></header>
+<div class="hero"><section class="block mid onmid"><h2>Revenue won this month</h2><div id="won"></div><div id="line"></div></section><div class="stack" id="tiles"></div></div>
+<div class="two"><section class="block"><h2>Sales funnel</h2><div class="steps" id="funnel"></div></section><section class="block"><h2>Open pipeline by stage</h2><p class="note">The solid part is expected revenue. The full bar is value.</p><ul class="open" id="pipe"></ul></section></div>
+<div class="two even"><section class="block"><h2>Follow-ups</h2><div id="tasks"></div></section><div style="display:grid;gap:14px;align-content:start"><section class="block"><h2>Deals won by month</h2><div id="bar"></div></section><section class="block"><h2>Recent activity</h2><div id="feed"></div></section></div></div></div>
+<div data-view="pipeline" hidden><header><h1>Pipeline</h1><div class="totals" id="totals"></div><button class="go">Add deal</button></header><div class="board" id="board"></div></div></main></div>
+<script src="shared.js"></script><script>
+const $ = id => document.getElementById(id); $('nav').innerHTML = nav();
+document.querySelectorAll('.go').forEach(b => b.innerHTML = icon('plus') + 'Add deal');
+$('tasks').innerHTML = followups(); $('feed').innerHTML = activity(5);
+function dash() {
+  const f = figures(), up = Math.round((f.now.revenue / f.last.revenue - 1) * 100), top = f.reached[0].value, big = Math.max(...f.byStage.map(s => s.value));
+  $('won').innerHTML = `<div class="num huge">${money(f.now.revenue)}</div><p><b>${up >= 0 ? 'Up' : 'Down'} ${Math.abs(up)}%</b> on November's ${money(f.last.revenue)}</p>`;
+  $('tiles').innerHTML = [['#06D6A0', 'Deals won this month', f.now.count, `${f.last.count} in November`], ['#FFC145', 'Open pipeline', money(f.openValue), `${f.open.length} open deals, ${f.late} late`], ['#F78C6B', 'Expected revenue', money(f.expected), 'From open deals']].map(t => `<section class="tile" style="background:${t[0]}"><p>${t[1]}</p><span class="num">${t[2]}</span><span>${t[3]}</span></section>`).join('');
+  lineChart($('line'), { height: 236, line: '#06D6A0', width: 3, grid: '#1B4C5C', muted: '#CDD8DB', ink: '#FFFFFF', surface: '#073B4C', end: '#FFC145' });
+  barChart($('bar'), { height: 200, fill: '#06D6A0', now: '#073B4C', grid: '#E6ECEE', muted: '#4A6B78' });
+  $('funnel').innerHTML = f.reached.map(s => `<div class="step" data-tip="${money(s.value)}|${s.count} deals reached ${s.name}"><b>${s.name}</b><span class="num">${short(s.value)}</span><small>${s.count} deals</small><i style="height:${s.value / top * 210}px;background:${s.color}"></i></div>`).join('');
+  $('pipe').innerHTML = f.byStage.map(s => `<li data-tip="${money(s.expected)} expected|of ${money(s.value)} at ${s.name}"><b style="font-weight:600">${s.name}</b><span class="num">${money(s.value)}</span><div class="bar"><i style="width:${s.expected / big * 100}%;background:${s.color}"></i><i style="width:${(s.value - s.expected) / big * 100}%;background:${s.color}59"></i></div></li>`).join('');
+}
+board($('board'), {
+  head: (s, t) => `<div class="top"><h2>${s.name}</h2><span class="num">${money(t.value)}</span><button aria-label="Add deal at ${s.name}">${icon("plus", 16)}</button></div><p class="sub">${money(t.expected)} expected<br>${t.count} deals</p>`,
+  card: d => `<span class="num val">${money(d.value)}</span><h3>${d.name}</h3><p>${d.org}</p><div class="meter"><i style="width:${d.prob}%"></i></div><div class="row"><span class="num">${d.prob}%</span>${isLate(d) ? late() : ''}<span class="num muted">${day(d.close)}</span></div>`,
+  onChange: f => $('totals').innerHTML = `<p>Open pipeline<span class="num">${money(f.openValue)}</span></p><p>Expected revenue<span class="num">${money(f.expected)}</span></p><p>Open deals<span class="num">${f.open.length}</span></p>` });
+start(id => id === 'dashboard' && dash());
+</script></body></html>
