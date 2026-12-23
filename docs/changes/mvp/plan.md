@@ -110,7 +110,7 @@ Each phase ends with its tests passing, `npm run check` clean and `docs/STATUS.m
 3. Follow the setup steps in `docs/STATUS.md` in a fresh copy of the repo.
 4. Use the whole app in Chrome as a salesperson would, checking each screen by eye. Fix what's found, with a test for each bug.
 
-**Done when** all eight success criteria in `docs/intent.md` are met.
+**Done when** all eight success criteria in `docs/changes/mvp/intent.md` are met.
 
 ## Risks
 

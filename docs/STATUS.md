@@ -1,6 +1,8 @@
 # Status
 
-The MVP is built: Dashboard, Organizations, Contacts, Deals and Pipeline, as described in `docs/spec.md`. All six phases of `docs/plan.md` are done.
+The MVP is built: Dashboard, Organizations, Contacts, Deals and Pipeline, as described in `docs/spec.md`. All six phases of its plan are done.
+
+The docs are organized for future changes: `docs/spec.md` describes the whole product, and each change has its own folder in `docs/changes/`.
 
 ## Setting up
 
@@ -32,4 +34,4 @@ Measured on a laptop with 500 each of organizations, contacts and deals, and mor
 
 ## Next
 
-Nothing is in progress. Ideas for later are in `docs/intent.md`.
+Nothing is in progress. Ideas for later are in `docs/spec.md`, under "What it doesn't do yet".
